@@ -15,15 +15,18 @@ Model building and tuning. I used scikit-learn to train and compare several mode
 Model evaluation. I learned that the right metric depends on the business cost of errors. For an imbalanced problem like fraud detection, accuracy can be misleading, so recall and precision matter more. Reading a confusion matrix helped me explain exactly what kinds of mistakes a model makes.
 Visualization. I used matplotlib and seaborn to create histograms, scatter plots, correlation heatmaps, and feature importance charts. Visualization helped me during exploration and again at the end, when I had to explain results clearly to readers without a technical background.
 Communication and critical thinking. Each project required me to explain my choices and limits in plain language. I learned to state what a model can and cannot do, which is as important as building it.
+
 How These Projects Prepare Me for Real-World ML Tasks
 The projects followed the same steps that real machine learning work follows: define the problem, prepare the data, build and tune models, evaluate them, and communicate the results. Practicing this full cycle several times gave me a repeatable process I can use on new problems.
 Working with messy, realistic data prepared me for the fact that workplace data is rarely clean. In my role as an Associate at Intellectt Inc. supporting the Abbott client team, I review and validate data regularly. This course gave me the tools to go further, such as finding patterns, flagging anomalies, and building simple predictive models from that data.
 The focus on evaluation and responsible AI is especially relevant to regulated industries like healthcare. In that setting, a model must be accurate, explainable, documented, and fair before anyone relies on it. I now understand why validation and clear documentation matter as much as model performance.
 Finally, presenting results to a business audience prepared me to work with stakeholders who make decisions but do not build models. Being able to translate a confusion matrix or a feature importance chart into a business recommendation is a skill I expect to use throughout my career.
+
 Conclusion
 This course gave me both technical skills and a clearer view of how AI creates value in business. I can now preprocess data, build and tune models, evaluate them with the right metrics, and present the results with clear visualizations. I also understand that responsible use, including fairness, transparency, and human oversight, is part of doing the work well.
 My next goal is to keep building on these skills with larger datasets and more advanced models. I plan to apply what I learned to data analysis and reporting in my current role and in a future career in business and data analytics<br>
 AI Statement (I have used gemini for error detection and understand the concept)
+
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
